@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pentru iubitul meu Andrei ❤️</title>
+    <style>
+        :root { --p-dark: #ff4d6d; --p-light: #ff85a2; --bg: #fff0f3; }
+        body { margin: 0; background: var(--bg); font-family: 'Georgia', serif; color: #590d22; text-align: center; overflow-x: hidden; }
+        
+        #bg-canvas { position: fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:1; }
+        .heart-float { position: absolute; color: var(--p-light); animation: floatUp linear infinite; }
+        @keyframes floatUp { from { transform: translateY(110vh) rotate(0deg); } to { transform: translateY(-10vh) rotate(360deg); } }
+
+        #music-panel { position: fixed; top: 20px; right: 20px; z-index: 1000; background: white; padding: 10px 20px; border-radius: 50px; border: 3px solid var(--p-light); display: none; align-items: center; gap: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+
+        .wrapper { max-width: 700px; margin: 30px auto; background: rgba(255, 255, 255, 0.98); padding: 40px; border-radius: 50px; border: 10px double var(--p-light); position: relative; z-index: 10; }
+        .step { display: none; }
+        .step.active { display: block; animation: fadeIn 0.6s ease; }
+        @keyframes fadeIn { from { opacity:0; transform: translateY(20px); } to { opacity:1; transform: translateY(0); } }
+
+        .frame { width: 100%; height: 350px; margin: 20px 0; border-radius: 25px; border: 5px solid white; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .frame img, .frame video { width: 100%; height: 100%; object-fit: contain; background-color: #fff; }
+
+        button { background: var(--p-dark); color: white; border: none; padding: 15px 35px; border-radius: 50px; font-size: 1.1rem; cursor: pointer; font-weight: bold; transition: 0.3s; margin: 10px; }
+        button:hover { transform: scale(1.05); background: #e63946; }
+
+        .letter { text-align: justify; line-height: 1.8; background: #fffafb; padding: 35px; border-radius: 30px; border-left: 12px solid var(--p-dark); white-space: pre-line; margin: 20px 0; font-size: 1.1rem; }
+
+        .quiz-container { background: #fff0f3; padding: 20px; border-radius: 20px; margin: 20px 0; border: 2px dashed var(--p-dark); }
+        .option-btn { background: white; color: var(--p-dark); border: 2px solid var(--p-dark); width: 80%; padding: 10px; margin: 5px; border-radius: 15px; cursor: pointer; transition: 0.3s; }
+        .option-btn:hover { background: var(--p-light); color: white; }
+
+        .big-heart { font-size: 5rem; cursor: pointer; transition: transform 0.2s; display: inline-block; margin: 20px; }
+        .big-heart:active { transform: scale(1.3); }
+        .desc-text { font-size: 1.2rem; color: var(--p-dark); font-weight: bold; min-height: 40px; line-height: 1.5; padding: 10px; }
+
+        #love-message { font-size: 1.3rem; font-style: italic; color: var(--p-dark); min-height: 60px; margin: 20px; padding: 10px; border: 1px solid var(--p-light); border-radius: 15px; display: flex; align-items: center; justify-content: center; }
+    </style>
+</head>
+<body>
+
+    <div id="bg-canvas"></div>
+    <audio id="main-audio" loop><source src="muzica.mp3.mp3" type="audio/mpeg"></audio>
+
+    <div id="music-panel">
+        <span>🎵</span>
+        <button onclick="toggleAudio()" id="toggleBtn" style="padding: 5px 15px; font-size: 0.8rem;">MUZICA: OFF</button>
+    </div>
+
+    <div class="wrapper">
+        <div class="step active" id="s1">
+            <h1>Bună, Andrei! ❤️</h1>
+            <div class="frame"><video autoplay loop muted playsinline><source src="pisica1.gif.mp4" type="video/mp4"></video></div>
+            <p>Am pregătit ceva special. Ești gata?</p>
+            <button onclick="startApp()">DESCHIDE SURPRIZA</button>
+        </div>
+
+        <div class="step" id="s2">
+            <h2>Cifrul Inimii 🔒🌸˚˖⋆</h2>
+            <div class="frame"><img src="pisica2.jpg.jpeg"></div>
+            <p>Data noastră (DDMM):</p>
+            <input type="text" id="codeIn" maxlength="4" style="padding:15px; font-size:1.5rem; text-align:center; border-radius:20px; border:3px solid var(--p-light);">
+            <br><button onclick="checkCode()">DEBLOCHEAZĂ ❤️</button>
+        </div>
+
+        <div class="step" id="s3">
+            <h1>💌 Te iubesc, frumosul meu</h1>
+            <div class="letter">Sunt seri în care mă gândesc la tine și simt că inima mea nu mai încape în piept. Și atunci îmi dau seama cât de mult te iubesc. Nu e doar un „te iubesc” spus din obișnuință sau din dor — e acel fel de iubire care mă schimbă, care mă face mai caldă, mai vie, mai eu.
+
+Mă simt atât de norocoasă că exiști în viața mea. Dintre toate întâmplările, dintre toți oamenii, tu ai ajuns să fii al meu. Și nu e nimic în lumea asta care să mi se pară mai prețios. Prezența ta îmi aduce liniște. Ești liniștea mea atunci când gândurile mele sunt haotice. Ești echilibrul meu. Ești acel sentiment profund că totul e exact unde trebuie să fie.
+
+Cu tine am învățat ce înseamnă să mă simt în siguranță fără să cer nimic. Să mă simt văzută. Înțeleasă. Dorită. Cu tine pot să fiu vulnerabilă, pot să fiu puternică, pot să fiu copilăroasă sau serioasă — și știu că sunt iubită în toate felurile mele.
+
+Ești acasă pentru mine. Nu un loc. Nu o adresă. Ci un sentiment. Când mă ții în brațe, când mă privești, când îmi spui pe nume — acolo e acasă. În tine. În noi.
+
+Ești prima mea iubire. Prima bătaie de inimă care a avut alt ritm. Prima emoție care m-a făcut să înțeleg că iubirea nu e doar un cuvânt, ci o forță care te schimbă pe dinăuntru. Și din tot sufletul meu sper să fii și ultima. Pentru că atunci când te iubesc pe tine, simt că nu mai am nevoie să caut nimic altceva. Tot ce îmi doresc e deja aici.
+
+Te iubesc în zilele bune. Te iubesc în zilele obosite. Te iubesc în tăceri și în râsete. Te iubesc pentru felul în care mă faci să simt. Pentru cum mă privești. Pentru cum mă ții aproape. Pentru cum exiști în viața mea fără să fie nevoie să forțezi nimic.
+
+Dacă ar fi să aleg din nou, te-aș alege pe tine. De fiecare dată. Fără ezitare.
+
+Îți mulțumesc că ești al meu. Îți mulțumesc că mă lași să te iubesc. Îți mulțumesc că exiști.
+
+Te iubesc mai mult decât pot scrie aici. Și poate chiar mai mult decât știu eu însămi.
+ 
+Te iubesc enorm!❤️ ྀི
+ 
+A ta pentru totdeauna🌸˚˖𓍢ִ໋🌷͙֒✧🩷˚⋆</div>
+            <button onclick="goToQuiz()">CONTINUĂ SURPRIZA ✨</button>
+        </div>
+
+        <div class="step" id="s4">
+            <h2>Cât de bine mă cunoști? 🧐</h2>
+            <div class="quiz-container">
+                <p id="question-text"></p>
+                <div id="options"></div>
+            </div>
+        </div>
+
+        <div class="step" id="s5">
+            <h2>Apasă pe inimă ❤️</h2>
+            <div class="big-heart" onclick="addWord()">❤️</div>
+            <div class="desc-text" id="desc-box">Ești iubitul meu...</div>
+            <p id="counter-text" style="font-size: 0.8rem; color: var(--p-light);">Apasă de 10 ori!</p>
+            <button id="btn-to-final" style="display:none;" onclick="next(6)">VEZI FINALUL ❤️</button>
+        </div>
+
+        <div class="step" id="s6">
+            <h1>Te iubesc la infinit! ♾️</h1>
+            <div class="frame"><img src="final.jpg.jpeg"></div>
+            <p>Apasă butonul pentru un gând drăguț:</p>
+            <div id="love-message">Ești cel mai frumos lucru din viața mea!</div>
+            <button onclick="generateMessage()">VREAU ALT MESAJ ❤️</button>
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById('main-audio');
+        const toggleBtn = document.getElementById('toggleBtn');
+        
+        function startApp() {
+            audio.play().then(() => { toggleBtn.innerText = "MUZICA: ON"; }).catch(e => console.log("Blocked"));
+            document.getElementById('music-panel').style.display = 'flex';
+            next(2);
+            startHearts();
+        }
+
+        function toggleAudio() {
+            if (audio.paused) { audio.play(); toggleBtn.innerText = "MUZICA: ON"; }
+            else { audio.pause(); toggleBtn.innerText = "MUZICA: OFF"; }
+        }
+
+        function next(n) {
+            document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+            document.getElementById('s'+n).classList.add('active');
+            window.scrollTo(0,0);
+        }
+
+        function checkCode() {
+            if(document.getElementById('codeIn').value === '2311') next(3);
+            else alert("Mai încearcă! ❤️");
+        }
+
+        // --- LOGICA QUIZ CORECTATĂ ---
+        let currentQuiz = 0;
+        const questions = [
+            { q: "Care este mâncarea mea preferată?", a: ["Borș", "Paste", "Sarmale", "Pireu cu cărniță"], correct: 3 },
+            { q: "Ce am purtat când ne-am văzut prima dată?", a: ["Rochie", "Blugi", "Fustă", "Pantaloni scurți"], correct: 0 },
+            // La întrebarea de mai jos, am pus 0 ca variantă corectă, dar orice buton va funcționa (vezi logica din loadQuestion)
+            { q: "Care este adevărul despre mine?", a: ["Iubesc profund", "Mă atașez complet", "Dau tot când iubesc", "Nu iubesc pe jumătate"], correct: "all" },
+            { q: "Care este lucrul care mă liniștește cel mai mult?", a: ["Să dorm", "Să stau în brațele tale", "Să ascult muzică", "Să ies să mă plimb"], correct: 1 },
+            { q: "Care este limbajul meu principal de iubire?", a: ["Cuvinte frumoase", "Timp petrecut împreună", "Gesturi mici și atenție", "Contact fizic"], correct: "all" }
+        ];
+
+        function goToQuiz() { next(4); currentQuiz = 0; loadQuestion(); }
+
+        function loadQuestion() {
+            const qData = questions[currentQuiz];
+            document.getElementById('question-text').innerText = qData.q;
+            const optionsDiv = document.getElementById('options');
+            optionsDiv.innerHTML = '';
+            
+            qData.a.forEach((opt, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'option-btn'; 
+                btn.innerText = opt;
+                btn.onclick = () => {
+                    // Dacă correct este "all", orice variantă e bună
+                    if(qData.correct === "all" || index === qData.correct) {
+                        currentQuiz++;
+                        if(currentQuiz < questions.length) loadQuestion();
+                        else next(5);
+                    } else { 
+                        alert("Nu e asta! ❤️"); 
+                    }
+                };
+                optionsDiv.appendChild(btn);
+            });
+        }
+
+        // --- LOGICA INIMA ---
+        const words = ["atent", "iubitor", "puternic", "special", "inteligent", "protector", "amuzant", "perfect", "unic", "al meu pentru totdeauna"];
+        let wordIdx = 0;
+        function addWord() {
+            if(wordIdx < words.length) {
+                const box = document.getElementById('desc-box');
+                box.innerHTML += ` <span style="color:var(--p-dark)">${words[wordIdx]}</span>,`;
+                wordIdx++;
+                if(wordIdx === words.length) {
+                    document.getElementById('btn-to-final').style.display = 'inline-block';
+                    document.getElementById('counter-text').innerText = "Ești totul pentru mine! ✨";
+                }
+            }
+        }
+
+        // --- MESAJE RANDOM ---
+        const messages = [
+            "Ești motivul pentru care zâmbesc în fiecare zi! 😊",
+            "Abia aștept să te văd și să te îmbrățișez! 🤗",
+            "Ești cel mai bun prieten și cel mai iubit bărbat! 💖",
+            "Lângă tine, lumea este mult mai frumoasă! 🌍",
+            "Mă faci să fiu cea mai fericită variantă a mea! ✨",
+            "Ești sufletul meu pereche! 👩‍❤️‍👨",
+            "Ești inima mea!❤️",
+            "Mă gândeam la tine și deja zâmbesc ca o prostuță 😄❤️",
+            "Tu ești notificarea mea preferată 📱💖",
+            "Sper că ziua ta e la fel de frumoasă ca tine 😘✨",
+            "Mi-e dor de tine… puțin. Adică mult. Adică foarte mult 😩💕",
+            "Norocul meu că exiști 🍀💞",
+            "Doar voiam să-ți spun că ești al meu și sunt mândră 😎💋",
+            "Dacă zâmbești acum, misiune îndeplinită 😁🎯💘"
+        ];
+
+        function generateMessage() {
+            const random = messages[Math.floor(Math.random() * messages.length)];
+            document.getElementById('love-message').innerText = random;
+        }
+
+        function startHearts() {
+            setInterval(() => {
+                const h = document.createElement('div');
+                h.className = 'heart-float'; h.innerHTML = '❤️';
+                h.style.left = Math.random() * 100 + 'vw';
+                h.style.fontSize = Math.random() * 20 + 10 + 'px';
+                h.style.animationDuration = Math.random() * 3 + 3 + 's';
+                document.getElementById('bg-canvas').appendChild(h);
+                setTimeout(() => h.remove(), 5000);
+            }, 500);
+        }
+    </script>
+</body>
+</html>
